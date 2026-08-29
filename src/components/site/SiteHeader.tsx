@@ -22,7 +22,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-border/70 bg-background/85 backdrop-blur-md">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-5">
         <Link to="/" className="flex flex-col leading-none">
-          <span className="font-display text-2xl tracking-tight">PD PALLADIUM</span>
+          <span className="font-display text-2xl tracking-tight">PALLADIUM</span>
           <span className="eyebrow mt-1">The Furniture Studio</span>
         </Link>
 

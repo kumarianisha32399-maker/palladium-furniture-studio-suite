@@ -6,13 +6,13 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/interior")({
   head: () => ({
     meta: [
-      { title: "Interior Solutions & Project Gallery — PD Palladium" },
+      { title: "Interior Solutions & Project Gallery — Palladium" },
       {
         name: "description",
         content:
           "Turnkey interiors for homes and offices: ceilings, panelling, flooring, lighting and bespoke joinery, delivered by one team.",
       },
-      { property: "og:title", content: "Interior Solutions & Project Gallery — PD Palladium" },
+      { property: "og:title", content: "Interior Solutions & Project Gallery — Palladium" },
       {
         property: "og:description",
         content: "Turnkey interiors for homes and offices, delivered by one accountable team.",
@@ -34,7 +34,7 @@ function InteriorPage() {
       <section className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-16 md:grid-cols-2">
         <img
           src={interiorCategoryImage}
-          alt="Completed residential interior by PD Palladium"
+          alt="Completed residential interior by Palladium"
           loading="lazy"
           width={1024}
           height={768}

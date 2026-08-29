@@ -12,16 +12,16 @@ import { Textarea } from "@/components/ui/textarea";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact & Consultation — PD Palladium" },
+      { title: "Contact & Consultation — Palladium" },
       {
         name: "description",
         content:
-          "Book a design consultation, request a quote or visit the PD Palladium studio in New Delhi.",
+          "Book a design consultation, request a quote or visit the Palladium studio in New Delhi.",
       },
-      { property: "og:title", content: "Contact & Consultation — PD Palladium" },
+      { property: "og:title", content: "Contact & Consultation — Palladium" },
       {
         property: "og:description",
-        content: "Book a design consultation or request a quote from the PD Palladium studio.",
+        content: "Book a design consultation or request a quote from the Palladium studio.",
       },
     ],
   }),
@@ -99,7 +99,7 @@ function ContactPage() {
 
         <aside className="h-max space-y-6 rounded-lg border border-border bg-card p-8">
           <Row icon={MapPin} title="Studio & workshop">
-            PD Palladium the Furniture Studio, Industrial Area Phase II, New Delhi 110020
+            Palladium the Furniture Studio, Industrial Area Phase II, New Delhi 110020
           </Row>
           <Row icon={Phone} title="Phone">
             +91 98100 00000

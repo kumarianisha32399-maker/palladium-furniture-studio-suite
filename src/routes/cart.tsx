@@ -8,9 +8,9 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/cart")({
   head: () => ({
     meta: [
-      { title: "Your Cart — PD Palladium" },
-      { name: "description", content: "Review the made-to-order pieces in your PD Palladium cart." },
-      { property: "og:title", content: "Your Cart — PD Palladium" },
+      { title: "Your Cart — Palladium" },
+      { name: "description", content: "Review the made-to-order pieces in your Palladium cart." },
+      { property: "og:title", content: "Your Cart — Palladium" },
       { property: "og:description", content: "Review your selected furniture before checkout." },
     ],
   }),

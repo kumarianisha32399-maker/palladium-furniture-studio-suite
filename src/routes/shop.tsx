@@ -8,13 +8,13 @@ import { ProductFilters, type Filters, defaultFilters, applyFilters } from "@/co
 export const Route = createFileRoute("/shop")({
   head: () => ({
     meta: [
-      { title: "Shop All Furniture — PD Palladium" },
+      { title: "Shop All Furniture — Palladium" },
       {
         name: "description",
         content:
           "Browse 43 made-to-order pieces across living, bedroom, dining, kitchen, wardrobe, office and custom furniture.",
       },
-      { property: "og:title", content: "Shop All Furniture — PD Palladium" },
+      { property: "og:title", content: "Shop All Furniture — Palladium" },
       {
         property: "og:description",
         content: "Made-to-order furniture across every room, built in our own workshop.",

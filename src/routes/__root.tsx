@@ -81,18 +81,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "PD Palladium — The Furniture Studio" },
+      { title: "Palladium — The Furniture Studio" },
       {
         name: "description",
         content:
-          "Made-to-order furniture, modular kitchens and complete interior solutions from PD Palladium.",
+          "Made-to-order furniture, modular kitchens and complete interior solutions from Palladium.",
       },
-      { name: "author", content: "PD Palladium" },
-      { property: "og:title", content: "PD Palladium — The Furniture Studio" },
+      { name: "author", content: "Palladium" },
+      { property: "og:title", content: "Palladium — The Furniture Studio" },
       {
         property: "og:description",
         content:
-          "Made-to-order furniture, modular kitchens and complete interior solutions from PD Palladium.",
+          "Made-to-order furniture, modular kitchens and complete interior solutions from Palladium.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

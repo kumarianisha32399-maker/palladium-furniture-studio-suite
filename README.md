@@ -7,19 +7,19 @@ copy this repo
 
 
 initial prompt
-# Build a Complete E-Commerce Website for PD PALLADIUM – The Furniture Studio
+# Build a Complete E-Commerce Website for PALLADIUM – The Furniture Studio
 
 Create a modern, premium, fully responsive **E-Commerce Website** for:
 
 **Client Name:** PALLADIUM
-**Business Name:** PD PALLADIUM – The Furniture Studio
+**Business Name:** PALLADIUM – The Furniture Studio
 **Address:** Shop: Sr. No. 11/9, Kharadi Bypass Road, Near Reliance Mart, Kharadi, Pune - 411014
 **Phone:** 7499104235 / 8087176827
 **Email:** [support@paulandiymfurniture.com](mailto:support@paulandiymfurniture.com)
 
 ## Business Description
 
-PD PALLADIUM – The Furniture Studio is a furniture manufacturing and interior decoration business specializing in complete furniture and interior solutions.
+PALLADIUM – The Furniture Studio is a furniture manufacturing and interior decoration business specializing in complete furniture and interior solutions.
 
 Main services:
 
@@ -177,7 +177,7 @@ Also show phone/email where appropriate.
 
 Left:
 
-PD PALLADIUM logo/wordmark.
+PALLADIUM logo/wordmark.
 
 Logo should visually feel like a premium furniture/interior brand.
 
@@ -554,7 +554,7 @@ Use masonry-style or grid gallery layouts.
 
 Add:
 
-"Transform Your Space With PD PALLADIUM"
+"Transform Your Space With PALLADIUM"
 
 CTA:
 
@@ -1110,7 +1110,7 @@ Create settings page with:
 ### Business Information
 
 Business Name:
-PD PALLADIUM – The Furniture Studio
+PALLADIUM – The Furniture Studio
 
 Phone:
 7499104235 / 8087176827
@@ -1171,7 +1171,7 @@ Columns:
 
 ### Contact
 
-PD PALLADIUM – The Furniture Studio
+PALLADIUM – The Furniture Studio
 
 Kharadi, Pune
 
@@ -1341,7 +1341,7 @@ Create a premium About Us page.
 
 Content should communicate:
 
-"PD PALLADIUM – The Furniture Studio combines furniture manufacturing with interior decoration expertise to create functional, elegant and personalized spaces."
+"PALLADIUM – The Furniture Studio combines furniture manufacturing with interior decoration expertise to create functional, elegant and personalized spaces."
 
 Include:
 
@@ -1369,7 +1369,7 @@ Use unique imagery.
 
 Display:
 
-PD PALLADIUM – The Furniture Studio
+PALLADIUM – The Furniture Studio
 
 Shop:
 Sr. No. 11/9, Kharadi Bypass Road,

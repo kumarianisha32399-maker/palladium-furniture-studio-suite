@@ -18,10 +18,10 @@ export const Route = createFileRoute("/category/$slug")({
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
-      return { meta: [{ title: "Category not found — PD Palladium" }, { name: "robots", content: "noindex" }] };
+      return { meta: [{ title: "Category not found — Palladium" }, { name: "robots", content: "noindex" }] };
     }
     const { category } = loaderData;
-    const title = `${category.name} Furniture — PD Palladium`;
+    const title = `${category.name} Furniture — Palladium`;
     return {
       meta: [
         { title },

@@ -16,10 +16,10 @@ export const Route = createFileRoute("/product/$id")({
   },
   head: ({ loaderData }) => {
     if (!loaderData) {
-      return { meta: [{ title: "Product not found — PD Palladium" }, { name: "robots", content: "noindex" }] };
+      return { meta: [{ title: "Product not found — Palladium" }, { name: "robots", content: "noindex" }] };
     }
     const { product } = loaderData;
-    const title = `${product.name} — PD Palladium`;
+    const title = `${product.name} — Palladium`;
     return {
       meta: [
         { title },

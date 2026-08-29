@@ -7,13 +7,13 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/modular-kitchen")({
   head: () => ({
     meta: [
-      { title: "Modular Kitchens — PD Palladium" },
+      { title: "Modular Kitchens — Palladium" },
       {
         name: "description",
         content:
           "L-shaped, U-shaped, parallel, island and peninsula modular kitchens built with marine ply and premium soft-close hardware.",
       },
-      { property: "og:title", content: "Modular Kitchens — PD Palladium" },
+      { property: "og:title", content: "Modular Kitchens — Palladium" },
       {
         property: "og:description",
         content: "Six kitchen layouts, built to measure with marine ply and soft-close hardware.",

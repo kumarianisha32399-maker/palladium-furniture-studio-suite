@@ -8,13 +8,13 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About the Studio — PD Palladium" },
+      { title: "About the Studio — Palladium" },
       {
         name: "description",
         content:
-          "Two decades of furniture making and interior fit-outs. Meet the workshop, the process and the people behind PD Palladium.",
+          "Two decades of furniture making and interior fit-outs. Meet the workshop, the process and the people behind Palladium.",
       },
-      { property: "og:title", content: "About the Studio — PD Palladium" },
+      { property: "og:title", content: "About the Studio — Palladium" },
       {
         property: "og:description",
         content: "Two decades of furniture making and interior fit-outs, all under one roof.",
@@ -37,13 +37,13 @@ function AboutPage() {
       <PageHeader
         eyebrow="Our story"
         title="A workshop first, a showroom second"
-        description="PD Palladium began as a two-bench joinery in 2004. The benches are still here — there are just a great many more of them."
+        description="Palladium began as a two-bench joinery in 2004. The benches are still here — there are just a great many more of them."
       />
 
       <section className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-16 md:grid-cols-2">
         <img
           src={aboutShowroom}
-          alt="The PD Palladium showroom floor"
+          alt="The Palladium showroom floor"
           loading="lazy"
           width={1024}
           height={768}

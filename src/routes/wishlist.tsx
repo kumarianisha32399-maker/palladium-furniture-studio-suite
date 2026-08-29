@@ -8,9 +8,9 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/wishlist")({
   head: () => ({
     meta: [
-      { title: "Your Wishlist — PD Palladium" },
-      { name: "description", content: "The PD Palladium pieces you have saved for later." },
-      { property: "og:title", content: "Your Wishlist — PD Palladium" },
+      { title: "Your Wishlist — Palladium" },
+      { name: "description", content: "The Palladium pieces you have saved for later." },
+      { property: "og:title", content: "Your Wishlist — Palladium" },
       { property: "og:description", content: "The furniture you have saved for later." },
     ],
   }),

@@ -10,13 +10,13 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "PD Palladium — Handcrafted Furniture & Interiors" },
+      { title: "Palladium — Handcrafted Furniture & Interiors" },
       {
         name: "description",
         content:
           "Made-to-order sofas, beds, wardrobes and modular kitchens, plus complete interior services. Designed and built in our own studio.",
       },
-      { property: "og:title", content: "PD Palladium — Handcrafted Furniture & Interiors" },
+      { property: "og:title", content: "Palladium — Handcrafted Furniture & Interiors" },
       {
         property: "og:description",
         content:
@@ -43,7 +43,7 @@ function Home() {
       <section className="relative isolate">
         <img
           src={heroHome}
-          alt="Contemporary living room furnished by PD Palladium"
+          alt="Contemporary living room furnished by Palladium"
           width={1600}
           height={900}
           className="h-[78vh] min-h-[520px] w-full object-cover"
@@ -57,7 +57,7 @@ function Home() {
                 Furniture worth keeping, interiors worth living in.
               </h1>
               <p className="mt-5 text-sm leading-relaxed text-primary-foreground/80 md:text-base">
-                PD Palladium designs and builds furniture, modular kitchens and full interiors to
+                Palladium designs and builds furniture, modular kitchens and full interiors to
                 order — solid materials, honest joinery, finishes applied by hand.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">

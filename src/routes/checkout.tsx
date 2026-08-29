@@ -11,9 +11,9 @@ import { Label } from "@/components/ui/label";
 export const Route = createFileRoute("/checkout")({
   head: () => ({
     meta: [
-      { title: "Checkout — PD Palladium" },
+      { title: "Checkout — Palladium" },
       { name: "description", content: "Confirm delivery details for your made-to-order furniture." },
-      { property: "og:title", content: "Checkout — PD Palladium" },
+      { property: "og:title", content: "Checkout — Palladium" },
       { property: "og:description", content: "Confirm delivery details and place your order." },
     ],
   }),

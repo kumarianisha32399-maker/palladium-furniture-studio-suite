@@ -12,13 +12,13 @@ import { Label } from "@/components/ui/label";
 export const Route = createFileRoute("/admin")({
   head: () => ({
     meta: [
-      { title: "Studio Admin — PD Palladium" },
+      { title: "Studio Admin — Palladium" },
       {
         name: "description",
         content: "Internal studio console for catalogue, orders and consultation enquiries.",
       },
       { name: "robots", content: "noindex" },
-      { property: "og:title", content: "Studio Admin — PD Palladium" },
+      { property: "og:title", content: "Studio Admin — Palladium" },
       {
         property: "og:description",
         content: "Internal studio console for catalogue, orders and enquiries.",

@@ -7,7 +7,7 @@ export function SiteFooter() {
     <footer className="mt-24 bg-primary text-primary-foreground">
       <div className="mx-auto grid max-w-7xl gap-12 px-5 py-16 md:grid-cols-2 lg:grid-cols-4">
         <div>
-          <p className="font-display text-2xl">PD PALLADIUM</p>
+          <p className="font-display text-2xl">PALLADIUM</p>
           <p className="eyebrow mt-1">The Furniture Studio</p>
           <p className="mt-5 max-w-xs text-sm text-primary-foreground/70">
             Furniture and interiors made to order, from our workshop to your home. Solid materials,
@@ -46,7 +46,7 @@ export function SiteFooter() {
           <ul className="space-y-3 text-sm text-primary-foreground/70">
             <li className="flex gap-3">
               <MapPin className="mt-0.5 size-4 shrink-0 text-accent" />
-              <span>PD Palladium the Furniture Studio, Industrial Area Phase II, New Delhi 110020</span>
+              <span>Palladium the Furniture Studio, Industrial Area Phase II, New Delhi 110020</span>
             </li>
             <li className="flex gap-3">
               <Phone className="mt-0.5 size-4 shrink-0 text-accent" />
@@ -66,7 +66,7 @@ export function SiteFooter() {
 
       <div className="border-t border-primary-foreground/15">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-5 py-6 text-xs text-primary-foreground/55 sm:flex-row">
-          <p>© {new Date().getFullYear()} PD Palladium. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Palladium. All rights reserved.</p>
           <Link to="/admin" className="hover:text-accent">
             Studio Admin
           </Link>

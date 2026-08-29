@@ -7,13 +7,13 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Interior & Fit-Out Services — PD Palladium" },
+      { title: "Interior & Fit-Out Services — Palladium" },
       {
         name: "description",
         content:
           "Furniture manufacturing, modular kitchens, POP work, painting, wooden flooring, blinds, civil and electrical work under one roof.",
       },
-      { property: "og:title", content: "Interior & Fit-Out Services — PD Palladium" },
+      { property: "og:title", content: "Interior & Fit-Out Services — Palladium" },
       {
         property: "og:description",
         content: "Nine in-house services covering every stage of a home or office fit-out.",
